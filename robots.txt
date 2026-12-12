@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thephguide.com/sitemap.xml
