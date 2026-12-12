@@ -1,1 +1,19 @@
-<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://thephguide.com/</loc></url><url><loc>https://thephguide.com/destinations/</loc></url><url><loc>https://thephguide.com/food-drink/</loc></url><url><loc>https://thephguide.com/stays/</loc></url><url><loc>https://thephguide.com/experiences/</loc></url><url><loc>https://thephguide.com/travel-tips/</loc></url><url><loc>https://thephguide.com/about/</loc></url></urlset>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://thephguide.com/</loc></url>
+<url><loc>https://thephguide.com/destinations/</loc></url>
+<url><loc>https://thephguide.com/destinations/manila/</loc></url>
+<url><loc>https://thephguide.com/destinations/palawan/</loc></url>
+<url><loc>https://thephguide.com/destinations/boracay/</loc></url>
+<url><loc>https://thephguide.com/destinations/cebu/</loc></url>
+<url><loc>https://thephguide.com/destinations/bohol/</loc></url>
+<url><loc>https://thephguide.com/destinations/siargao/</loc></url>
+<url><loc>https://thephguide.com/destinations/central-luzon/</loc></url>
+<url><loc>https://thephguide.com/destinations/northern-luzon/</loc></url>
+<url><loc>https://thephguide.com/food-drink/</loc></url>
+<url><loc>https://thephguide.com/stays/</loc></url>
+<url><loc>https://thephguide.com/experiences/</loc></url>
+<url><loc>https://thephguide.com/travel-tips/</loc></url>
+<url><loc>https://thephguide.com/about/</loc></url>
+<url><loc>https://thephguide.com/stories/</loc></url>
+</urlset>
