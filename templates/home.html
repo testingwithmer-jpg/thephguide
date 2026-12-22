@@ -1,0 +1,40 @@
+{% extends 'base.html' %}
+{% import 'parts.html' as parts with context %}
+{% block main %}
+<section class="hero" data-hero>
+  <div class="hero-pics">{% for d in dests[:6] %}<div{% if loop.first %} class="on"{% endif %}>{{ img(d.photo.file, d.photo.alt, '100vw', eager=loop.first) }}</div>{% endfor %}</div>
+  <div class="wrap hero-text">
+    <h1>Seven thousand islands. Start with one.</h1>
+    <ul class="names">{% for d in dests[:6] %}<li><a href="{{ d.url }}"{% if loop.first %} class="on"{% endif %} data-line="{{ d.line }}">{{ d.name }}</a></li>{% endfor %}</ul>
+    <p class="hero-line" aria-hidden="true">{{ dests[0].line }}</p>
+  </div>
+</section>
+<section class="glance" aria-labelledby="glance"><div class="wrap">
+  <h2 id="glance">Know before you book</h2>
+  <ul>{% for g in site.glance['items'] %}<li><a href="{{ g.link }}"><b>{{ g.value }}</b><strong>{{ g.label }}</strong><span>{{ g.note }}</span></a></li>{% endfor %}</ul>
+</div></section>
+<section class="wrap lead">
+  <a class="lead-main" href="{{ lead.url }}"><div class="shot">{{ img(lead.image, lead.image_alt, '(max-width: 900px) 100vw, 66vw') }}</div><h2>{{ lead.title }}</h2><p>{{ lead.description }}</p></a>
+  <div class="lead-side">{% for a in side %}<a href="{{ a.url }}"><div class="shot">{{ img(a.image, a.image_alt, '(max-width: 900px) 40vw, 22vw') }}</div><h3>{{ a.title }}</h3></a>{% endfor %}</div>
+</section>
+{% for ad in ads_for('home') %}<div class="wrap">{{ parts.banner(ad) }}</div>{% endfor %}
+<section class="atlas"><div class="wrap">
+  <div class="atlas-map">{{ parts.map(dests[0].slug) }}</div>
+  <div class="atlas-side">
+    <h2>Find your place on the map</h2>
+    <div class="atlas-cards">{% for d in dests %}<a href="{{ d.url }}" data-card="{{ d.slug }}"{% if loop.first %} class="on"{% endif %}><div class="shot">{{ img(d.photo.file, d.photo.alt, '(max-width: 900px) 90vw, 40vw') }}</div><h3>{{ d.name }}</h3><p>{{ d.intro }}</p><dl>{% for k, x in d.facts.items() %}{% if loop.index <= 3 %}<div><dt>{{ k }}</dt><dd>{{ x }}</dd></div>{% endif %}{% endfor %}</dl></a>{% endfor %}</div>
+  </div>
+</div></section>
+{% if 'filipino-food-guide' in by_slug %}{% set f = by_slug['filipino-food-guide'] %}
+<section class="plates">
+  <div class="wrap plates-head"><h2>Order these first</h2><p>Sour, salty, smoky and seldom spicy. Ten dishes that explain the country. <a href="{{ f.url }}">Read the food guide</a></p></div>
+  <ul class="plate-rail" tabindex="0" aria-label="Filipino dishes">{% for r in f.ranked %}<li><a href="{{ f.url }}#{{ slugify(r.name) }}">{{ img(r.image, r.name, '280px') }}<b>{{ r.name }}</b><span>{{ r.where }}</span></a></li>{% endfor %}</ul>
+</section>
+{% endif %}
+{% if lists %}<section class="wrap block"><h2>Top 10 lists</h2>{% for L in lists.values() %}{{ parts.listrow(L) }}{% endfor %}</section>{% endif %}
+<section class="wrap block">
+  <div class="block-head"><h2>Plan it properly</h2><a href="/stories/">All guides</a></div>
+  <div class="mosaic">{% for a in rest[:7] %}{{ parts.card(a, '(max-width: 700px) 100vw, 50vw') }}{% endfor %}</div>
+</section>
+{{ parts.sell() }}
+{% endblock %}

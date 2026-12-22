@@ -1,19 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://thephguide.com/</loc></url>
-<url><loc>https://thephguide.com/destinations/</loc></url>
-<url><loc>https://thephguide.com/destinations/manila/</loc></url>
-<url><loc>https://thephguide.com/destinations/palawan/</loc></url>
-<url><loc>https://thephguide.com/destinations/boracay/</loc></url>
-<url><loc>https://thephguide.com/destinations/cebu/</loc></url>
-<url><loc>https://thephguide.com/destinations/bohol/</loc></url>
-<url><loc>https://thephguide.com/destinations/siargao/</loc></url>
-<url><loc>https://thephguide.com/destinations/central-luzon/</loc></url>
-<url><loc>https://thephguide.com/destinations/northern-luzon/</loc></url>
-<url><loc>https://thephguide.com/food-drink/</loc></url>
-<url><loc>https://thephguide.com/stays/</loc></url>
-<url><loc>https://thephguide.com/experiences/</loc></url>
-<url><loc>https://thephguide.com/travel-tips/</loc></url>
-<url><loc>https://thephguide.com/about/</loc></url>
-<url><loc>https://thephguide.com/stories/</loc></url>
-<url><loc>https://thephguide.com/partnerships/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://www.thephguide.com/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/palawan-b978e5-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/where-to-stay-in-manila/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/manila-night-7ecc45-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/where-to-stay-in-boracay/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/paraw-bfa4c5-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/ten-days-in-the-philippines/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/elnido-sunset-78848d-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/sinulog-2027-guide/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/sinulog-497a5a-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/siargao-first-time-guide/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/cloud9-ba362e-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/philippines-entry-requirements-etravel/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/airport-e87653-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/moalboal-kawasan-falls-guide/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/kawasan-falls-1-85e9a1-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/manila-airport-to-city/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/makati-9fa515-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/intramuros-walking-guide/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/san-agustin-eeb2ae-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/how-to-get-to-boracay-fees/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/boracay-palms-0b0ce5-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/getting-around-the-philippines/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/ferry-a48b4c-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/filipino-food-guide/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/halo-halo-bb0beb-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/el-nido-or-coron/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/lagoon-a50af9-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/el-nido-island-hopping-tours/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/elnido-f7e216-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/bohol-two-day-itinerary/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/tarsier-93fe91-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/best-time-to-visit-the-philippines/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/coron-c98527-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/best-islands-in-the-philippines/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/panglao-0cdcd2-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/banaue-batad-rice-terraces/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/batad-a2ad63-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/islands/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/cloud9-ba362e-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/experiences/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/sinulog-497a5a-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/food-drink/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/halo-halo-bb0beb-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stays/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/manila-night-7ecc45-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/travel-tips/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/elnido-sunset-78848d-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/stories/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/elnido-f7e216-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/destinations/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/boracay-0e5545-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/destinations/palawan/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/palawan-b978e5-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/destinations/boracay/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/boracay-0e5545-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/destinations/siargao/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/siargao-1e2b4a-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/destinations/cebu/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/cebu-415db9-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/destinations/bohol/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/bohol-214065-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/destinations/manila/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/san-agustin-eeb2ae-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/destinations/northern-luzon/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/northern-luzon-18d59f-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/destinations/central-luzon/</loc><lastmod>2026-12-22</lastmod><image:image><image:loc>https://www.thephguide.com/assets/sizes/central-luzon-7d1857-1600.webp</image:loc></image:image></url>
+  <url><loc>https://www.thephguide.com/about/</loc></url>
+  <url><loc>https://www.thephguide.com/editorial-policy/</loc></url>
+  <url><loc>https://www.thephguide.com/partnerships/</loc></url>
+  <url><loc>https://www.thephguide.com/privacy/</loc></url>
+  <url><loc>https://www.thephguide.com/photo-credits/</loc></url>
+</urlset>

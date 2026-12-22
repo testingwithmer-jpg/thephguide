@@ -1,0 +1,48 @@
+name: Siargao
+order: 3
+region: Off Mindanao
+line: Reef breaks, palm forest and nowhere to be
+intro: Siargao made its name with one wave, Cloud 9. Most visitors now come for the scooters, lagoons and slow mornings
+  around it.
+photo:
+  file: photos/siargao.jpg
+  alt: The wooden boardwalk over the reef in Siargao at sunset
+facts:
+  Get there: Fly from Cebu, about one hour, or from Clark
+  Best months: March to May for boats, September to November for surf
+  Allow: Four or five nights
+  Airport van: About ₱300 a person to General Luna
+places:
+- name: Sugba Lagoon
+  text: A green lagoon in the mangroves near Del Carmen. Paddle, swim or jump.
+  image: Sugba Lagoon.jpg
+- name: Magpupungko
+  text: Rock pools that appear at low tide. Check the tide table before you go.
+  image: Magpupungko Rock Pools.jpg
+- name: Cloud 9
+  text: The famous right-hand reef break, and a good place to watch it from.
+  image: Cloud 9 surfing.jpg
+guides:
+- siargao-first-time-guide
+- best-islands-in-the-philippines
+map:
+  x: 367.8
+  y: 446
+  label: right
+body: '## General Luna and around
+
+
+  General Luna is the main base, with most of the cafes, hostels and villas. Cloud 9 is about 5 km up the road.
+  You do not need to surf to enjoy it, because a boardwalk runs out over the reef and puts you level with the wave.
+
+
+  Beginners should take lessons at the gentler breaks nearby. Cloud 9 itself breaks over shallow reef.
+
+
+  ## Two seasons, two different trips
+
+
+  The best surf arrives from about September to November, when typhoons are also most likely. Calm water for island
+  hopping is more reliable from March to May. Pick the trip you want, then the month.
+
+  '

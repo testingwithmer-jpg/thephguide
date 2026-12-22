@@ -1,0 +1,42 @@
+{% macro card(a, sizes='(max-width: 700px) 100vw, 33vw') %}
+<article class="card">
+  <a href="{{ a.url }}"><div class="shot">{{ img(a.image, a.image_alt, sizes) }}</div><h3>{{ a.title }}</h3></a>
+  <p>{{ a.description }}</p>
+</article>
+{% endmacro %}
+
+{% macro tall(d, line=True) %}
+<a class="tall" href="{{ d.url }}">{{ img(d.photo.file, d.photo.alt, '(max-width: 700px) 80vw, 33vw') }}<span><b>{{ d.name }}</b>{% if line %}{{ d.line }}{% endif %}</span></a>
+{% endmacro %}
+
+{% macro banner(ad) %}
+<aside class="banner" data-seen="ad/{{ ad.id }}" data-until="{{ ad.end }}">
+  <a href="{{ ad.url }}" target="_blank" rel="sponsored noopener" data-click="ad/{{ ad.id }}/website">
+    {% if ad.image %}<div class="shot">{{ img(ad.image, ad.headline, '(max-width: 700px) 100vw, 40vw') }}</div>{% endif %}
+    <div><span class="tag">Advertisement</span><h3>{{ ad.headline }}</h3><p>{{ ad.text }}</p></div>
+  </a>
+</aside>
+{% endmacro %}
+
+{% macro listrow(L) %}
+<section class="listrow">
+  <h3><a href="/{{ L.url }}">{{ L.title }}</a></h3>
+  <ol class="rail">{% for it in L['items'] %}<li><a href="/{{ L.url }}#{{ it.id }}"><div class="shot">{{ img(it.photos[0].file, it.photos[0].alt, '260px') }}</div><b>{{ it.rank }}. {{ it.name }}</b></a></li>{% endfor %}</ol>
+</section>
+{% endmacro %}
+
+{% macro sell() %}
+<section class="sell"><div class="wrap">
+  <h2>Run a hotel, restaurant or tour in the Philippines?</h2>
+  <div><p>Travellers read these pages while they are still deciding. Put your business in front of them, and get a report that shows what it did.</p><a class="button" href="/partnerships/">See the options</a></div>
+</div></section>
+{% endmacro %}
+
+{% macro facts(items, cls='') %}<dl class="facts {{ cls }}">{% for k, x in items.items() %}<div><dt>{{ k }}</dt><dd>{{ x }}</dd></div>{% endfor %}</dl>{% endmacro %}
+
+{% macro map(active=None) %}
+<svg class="map" viewBox="-30 60 475 605" role="group" aria-label="Map of the Philippines">
+  <path class="land" d="{{ map_path }}"/>
+  {% for d in dests %}<a href="{{ d.url }}" data-pin="{{ d.slug }}"{% if active == d.slug %} class="on"{% endif %} aria-label="{{ d.name }}"><circle class="hit" cx="{{ d.map.x }}" cy="{{ d.map.y }}" r="20"/><circle class="dot" cx="{{ d.map.x }}" cy="{{ d.map.y }}" r="6.5"/><text x="{{ d.map.x + (13 if d.map.label == 'right' else -13) }}" y="{{ d.map.y + 6 }}" text-anchor="{{ 'start' if d.map.label == 'right' else 'end' }}">{{ d.name }}</text></a>{% endfor %}
+</svg>
+{% endmacro %}

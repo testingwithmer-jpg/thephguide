@@ -1,0 +1,49 @@
+name: Boracay
+order: 2
+region: Western Visayas
+line: Four kilometres of white sand, sorted by station
+intro: Boracay is small, easy and busy. Choose the right stretch of White Beach and most of the planning is done.
+photo:
+  file: photos/boracay.jpg
+  alt: A thatched sunshade on White Beach, Boracay
+facts:
+  Get there: Fly to Caticlan, then a 10 to 15 minute boat
+  Best months: November to May
+  Allow: Three or four nights
+  Port fees: ₱500 for foreign visitors, boat included
+places:
+- name: White Beach
+  text: Swim in the morning, walk it at low tide, come back for the sunset.
+  image: Station 1 beachfront.jpg
+- name: Bulabog Beach
+  text: The windward side, with kite schools and fewer sunbeds.
+  image: Bulabog Beach.jpg
+- name: D'Mall
+  text: The open-air lanes behind Station 2 where most people end up for dinner.
+  image: D'Mall shopping area.jpg
+guides:
+- how-to-get-to-boracay-fees
+- where-to-stay-in-boracay
+map:
+  x: 204.2
+  y: 361.2
+  label: left
+body: '## Three stations and a windy side
+
+
+  White Beach runs down the west coast and is split into three. Station 1, in the north, has the widest sand and
+  the larger resorts. Station 2 is the centre, with D''Mall, most of the restaurants and the most noise. Station
+  3 is quieter and usually cheaper.
+
+
+  Bulabog Beach is a short walk across the island. It catches the northeast wind from about November to April, which
+  makes it the kitesurfing side.
+
+
+  ## Getting onto the island
+
+
+  Boracay has no airport. You land at Caticlan or Kalibo, travel to Caticlan Jetty Port, pay the port fees and cross
+  by boat in 10 to 15 minutes.
+
+  '

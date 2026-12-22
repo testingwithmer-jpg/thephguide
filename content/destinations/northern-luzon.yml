@@ -1,0 +1,50 @@
+name: Northern Luzon
+order: 7
+region: Luzon
+line: Rice terraces, cold mornings and cobbled streets
+intro: Go north for mountains instead of beaches. The roads are long and the reward is a landscape people have farmed
+  by hand for centuries.
+photo:
+  file: photos/northern-luzon.jpg
+  alt: Batad village among flooded rice terraces, Ifugao
+facts:
+  Get there: Overnight bus from Manila to Banaue, about ten hours
+  Best months: February to May, and October to December
+  Allow: Four days for the terraces, three more for Vigan
+  Pack: A warm layer for the evenings
+places:
+- name: Batad
+  text: A bowl of terraces with a village at the bottom.
+  image: Batad Rice Terraces.jpg
+- name: Vigan
+  text: Calle Crisologo and the lanes around it.
+  image: Vigan heritage streets.jpg
+- name: Baguio
+  text: The pine-covered summer capital, and a sensible halfway stop.
+  image: Baguio city and mountains.jpg
+guides:
+- banaue-batad-rice-terraces
+- getting-around-the-philippines
+map:
+  x: 170.6
+  y: 163.2
+  label: right
+body: '## Banaue, Batad and Sagada
+
+
+  Banaue is the hub for the Ifugao rice terraces. Batad, a village reached partly on foot, has the most dramatic
+  of them, shaped like an amphitheatre. Sagada, further into the mountains, is known for caves, pine forest and
+  hanging coffins.
+
+
+  These are working farms and living communities. Walk on the paths, ask before you photograph people and hire a
+  local guide.
+
+
+  ## Vigan
+
+
+  Vigan is on the northwest coast, far from the terraces by road. Its Spanish-era streets of stone and wood houses
+  are a World Heritage site and look best early in the morning, before the day visitors.
+
+  '

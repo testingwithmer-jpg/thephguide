@@ -1,0 +1,12 @@
+# Banner adverts you have sold. Each shows between its start and end dates.
+# Example:
+# - id: island-resort-january
+#   client: Island Resort
+#   headline: Stay three nights, pay for two
+#   text: Breakfast and boat transfers included.
+#   image: island-resort.jpg
+#   url: https://example.com
+#   where: [home, stays, articles]   # home, articles, or any section name
+#   start: 2027-01-01
+#   end: 2027-01-31
+[]

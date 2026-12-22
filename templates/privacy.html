@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block main %}
+<div class="wrap prose page">
+<h1>Privacy</h1>
+<h2>What we count</h2>
+<p>We count page visits, how often listings are seen and how often links are tapped. We use GoatCounter for this. It does not use cookies and does not build a profile of you. It records the page, the site that sent you here, your country, and your browser and screen size.</p>
+<h2>Cookies</h2>
+<p>{% if site.adsense %}Google and its partners use cookies to show and measure adverts on this site. You can manage this at <a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google ad settings</a>.{% else %}This site does not set cookies. If that changes, for example when we start showing adverts from an ad network, we will update this page.{% endif %}</p>
+<h2>Email</h2>
+<p>If you write to us, we use your address only to reply.</p>
+</div>
+{% endblock %}

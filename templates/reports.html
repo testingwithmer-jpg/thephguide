@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block main %}
+<link rel="stylesheet" href="/reports.css?v={{ v }}">
+<div class="wrap reports">
+<section id="connect" hidden>
+  <h1>Connect your visitor counts</h1>
+  <p>You do this once on each device. Your key stays in this browser and is never uploaded to the website.</p>
+  <ol>
+    <li>Create a free account at <a href="https://www.goatcounter.com/signup" target="_blank" rel="noopener">goatcounter.com/signup</a>. For the code, enter <b>{{ site.goatcounter }}</b>. Counting starts as soon as the account exists.</li>
+    <li>In GoatCounter, open your user menu, then API. Create a key with the "Read statistics" permission.</li>
+    <li>Paste the key here.</li>
+  </ol>
+  <form id="key-form"><label for="key">GoatCounter key</label><div class="search-row"><input id="key" type="password" autocomplete="off" required><button class="button">Connect</button></div></form>
+  <p id="connect-error" role="alert"></p>
+</section>
+<section id="board" hidden>
+  <div class="bar no-print">
+    <h1>Reports</h1>
+    <form id="range">
+      <label>Period <select id="period"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="month">This month</option><option value="last">Last month</option><option value="custom">Choose dates</option></select></label>
+      <span id="custom" hidden><label>From <input type="date" id="from"></label> <label>To <input type="date" id="to"></label></span>
+      <label>Report for <select id="who"><option value="">Whole website</option></select></label>
+      <button class="button">Show</button>
+    </form>
+  </div>
+  <p id="status" role="status"></p>
+  <div id="report"></div>
+  <p class="no-print tools"><button class="button quiet" id="print">Print or save as PDF</button> <button class="button quiet" id="csv">Download spreadsheet (CSV)</button> <button class="button quiet" id="forget">Disconnect this device</button></p>
+</section>
+</div>
+<script>window.CATALOGUE = {{ catalogue }}; window.COUNTER = "https://{{ site.goatcounter }}.goatcounter.com";</script>
+<script src="/reports.js?v={{ v }}" defer></script>
+{% endblock %}

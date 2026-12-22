@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+{% block main %}
+<div class="wrap prose page">
+<h1>How we make our guides</h1>
+<h2>Checking facts</h2>
+<p>We use software, including AI tools, to research and draft our guides. Prices, routes and rules are checked against official sites or recent published reports, and the sources are listed at the end of each guide. If sources disagree, we say so or leave the detail out.</p>
+<p>We do not claim to have visited a place unless we have, and we do not publish invented reviews or quotes.</p>
+<h2>Corrections</h2>
+<p>If something is wrong, email <a href="mailto:{{ site.email }}?subject=Correction">{{ site.email }}</a> with the page address. We fix confirmed mistakes and change the date on the page.</p>
+<h2>Advertising</h2>
+<p>Businesses can pay for listings, features and banners. Banners are marked as advertisements, and pages with paid listings say so. Details in a business listing come from the business, so confirm them before you book.</p>
+<h2>Photographs</h2>
+<p>Openly licensed photographs are named on our <a href="/photo-credits/">photo credits</a> page. If a photograph here is yours and you want it credited or removed, email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</div>
+{% endblock %}

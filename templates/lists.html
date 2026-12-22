@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% import 'parts.html' as parts with context %}
+{% block main %}
+<div class="wrap page-head"><h1>Top 10 lists</h1><p class="standfirst">Places to eat, stay and shop, city by city, with photographs and contact details.</p></div>
+<div class="wrap">{% for L in lists.values() %}{{ parts.listrow(L) }}{% endfor %}</div>
+{{ parts.sell() }}
+{% endblock %}

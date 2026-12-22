@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block main %}
+<div class="wrap prose page">
+<h1>Search</h1>
+<form role="search" action="/search/"><label for="q">What are you looking for?</label><div class="search-row"><input id="q" name="q" type="search" autocomplete="off"><button class="button" type="submit">Search</button></div></form>
+<p id="count" role="status"></p>
+<ul id="results"></ul>
+</div>
+{% endblock %}

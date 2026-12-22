@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% import 'parts.html' as parts with context %}
+{% block main %}
+<div class="wrap page-head"><h1>{{ L.title }}</h1><p class="standfirst">{{ L.intro }}</p><p class="dates">Updated {{ L.updated | nice_date }}. Some businesses on this list are advertisers.</p></div>
+<div class="wrap">
+  <div class="answer"><h2>The short answer</h2><p>{{ L.answer }}</p></div>
+  {% for it in L['items'] %}
+  <article class="listing" id="{{ it.id }}" data-seen="{{ L.key }}/{{ it.id }}">
+    <div class="listing-photos">{% for ph in it.photos %}<a href="{{ pic(ph.file).large }}" data-zoom data-click="{{ L.key }}/{{ it.id }}/photo">{{ img(ph.file, ph.alt, '(max-width: 900px) 50vw, 380px') }}</a>{% endfor %}</div>
+    <div><h2>{{ it.rank }}. {{ it.name }}</h2><p class="where">{{ it.category }}, {{ it.location }}</p><p>{{ it.text }}</p>
+      <ul>{% for h in it.highlights %}<li>{{ h }}</li>{% endfor %}</ul>
+      <p class="actions">{% for l in it.links %}<a class="button{% if not l.get('primary') %} quiet{% endif %}" href="{{ l.url }}"{% if l.type not in ('call', 'email', 'article') %} target="_blank" rel="sponsored noopener"{% endif %} data-click="{{ L.key }}/{{ it.id }}/{{ l.type }}">{{ l.label }}</a>{% endfor %}</p></div>
+  </article>
+  {% endfor %}
+  <section class="after">{% for q in L.faq %}<div class="qa"><h3>{{ q.q }}</h3><p>{{ q.a }}</p></div>{% endfor %}</section>
+</div>
+{% endblock %}

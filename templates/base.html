@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}{% if url != '/' %} | {{ site.name }}{% endif %}</title>
+<meta name="description" content="{{ description }}">
+{% if index %}
+<link rel="canonical" href="{{ domain }}{{ url }}">
+<meta name="robots" content="max-image-preview:large">
+{% else %}
+<meta name="robots" content="noindex">
+{% endif %}
+<meta property="og:site_name" content="{{ site.name }}">
+<meta property="og:type" content="{{ kind }}">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ domain }}{{ url }}">
+{% if og_image %}
+<meta property="og:image" content="{{ domain }}{{ pic(og_image).large }}">
+<meta name="twitter:card" content="summary_large_image">
+{% endif %}
+<meta name="theme-color" content="#24102f">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-180.png">
+<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="/feed.xml">
+<link rel="preload" href="/fonts/gloock-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css?v={{ v }}">
+{% if site.adsense and url != '/reports/' %}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ site.adsense }}" crossorigin="anonymous"></script>
+{% endif %}
+{{ ld }}
+</head>
+{% macro sun() %}<svg class="sun" viewBox="-50 -50 100 100" aria-hidden="true"><circle r="17"/>{% for a in range(0, 360, 45) %}<path d="M-7-23 0-48 7-23Z" transform="rotate({{ a }})"/>{% endfor %}</svg>{% endmacro %}
+<body{% if url == '/' %} class="home"{% endif %} data-count="{{ site.goatcounter }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top{% if over %} over{% endif %}">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="{{ site.name }}, home">{{ sun() }}The PH Guide</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" aria-label="Main">
+      {% macro item(key, href, label) %}<a href="{{ href }}"{% if nav == key %} aria-current="page"{% endif %}>{{ label }}</a>{% endmacro %}
+      {{ item('destinations', '/destinations/', 'Destinations') }}
+      {% for key, s in live.items() %}{{ item(key, section_url(key), s.title) }}{% endfor %}
+      {% if lists %}{{ item('lists', '/lists/', 'Top 10 lists') }}{% endif %}
+      <a href="/search/">Search</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div><p class="foot-line">Good trips start with the right island.</p><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
+    <nav aria-label="Destinations">{% for d in dests %}<a href="{{ d.url }}">{{ d.name }}</a>{% endfor %}</nav>
+    <nav aria-label="Guides">{% for key, s in live.items() %}<a href="{{ section_url(key) }}">{{ s.title }}</a>{% endfor %}<a href="/stories/">All guides</a><a href="/search/">Search</a></nav>
+    <nav aria-label="About"><a href="/partnerships/">Advertise</a><a href="/about/">About and contact</a><a href="/editorial-policy/">Editorial policy</a><a href="/photo-credits/">Photo credits</a><a href="/privacy/">Privacy</a></nav>
+  </div>
+  <p class="wordmark" aria-hidden="true">The PH Guide</p>
+  <p class="wrap foot-end">&copy; {{ year }} {{ site.name }}</p>
+</footer>
+<script src="/site.js?v={{ v }}" defer></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% import 'parts.html' as parts with context %}
+{% block main %}
+<section class="dest-hero">
+  {{ img(d.photo.file, d.photo.alt, '100vw', eager=True) }}
+  <div class="wrap"><h1>{{ d.name }}</h1><p>{{ d.line }}</p></div>
+  {% if d.credit %}<p class="credit">Photo: <a href="{{ d.credit.page }}" target="_blank" rel="noopener">{{ d.credit.author }}</a>, {{ d.credit.licence }}</p>{% endif %}
+</section>
+<div class="dest-facts"><div class="wrap">{{ parts.facts(d.facts) }}</div></div>
+<div class="wrap dest-body">
+  <div class="prose"><nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><a href="/destinations/">Destinations</a></nav><p class="standfirst">{{ d.intro }}</p>{{ d.html }}</div>
+  <div class="dest-map">{{ parts.map(d.slug) }}</div>
+</div>
+<section class="wrap block"><h2>What to see in {{ d.name }}</h2><div class="spots">{% for p in d.places %}<figure><a href="{{ pic(p.image).large }}" data-zoom>{{ img(p.image, p.name, '(max-width: 700px) 100vw, 33vw') }}</a><figcaption><h3>{{ p.name }}</h3><p>{{ p.text }}</p></figcaption></figure>{% endfor %}</div></section>
+{% if guides %}<section class="wrap block"><h2>Guides for this trip</h2><div class="grid two">{% for g in guides %}{{ parts.card(g, '(max-width: 700px) 100vw, 50vw') }}{% endfor %}</div></section>{% endif %}
+<section class="wrap block"><h2>Or go here instead</h2><div class="talls four">{% for x in others %}{{ parts.tall(x, False) }}{% endfor %}</div></section>
+{% endblock %}

@@ -1,0 +1,51 @@
+name: Palawan
+order: 1
+region: Western islands
+line: Limestone walls, and lagoons you paddle into
+intro: El Nido and Coron are the two big bases. They are separate islands with separate airports, so decide which
+  one leads your trip.
+photo:
+  file: photos/palawan.jpg
+  alt: A lagoon between limestone cliffs in Bacuit Bay, El Nido
+facts:
+  Get there: Fly to El Nido (Lio), Busuanga for Coron, or Puerto Princesa
+  Best months: February and March for calm water
+  Allow: Four nights for one base, seven for two
+  Eco fee: ₱400 in El Nido, valid ten days
+places:
+- name: Nacpan Beach
+  text: A long open beach north of El Nido town. Go by van or scooter and stay for the afternoon.
+  image: Nacpan Beach.jpg
+- name: Underground River
+  text: A river that runs through a cave to the sea near Puerto Princesa. Visits are by permit and paddle boat.
+  image: Puerto Princesa Underground River.webp
+- name: Port Barton
+  text: A small beach town with boat trips and early nights.
+  image: Port Barton.jpg
+guides:
+- el-nido-island-hopping-tours
+- el-nido-or-coron
+map:
+  x: 105.6
+  y: 392.8
+  label: left
+body: '## Choose a base first
+
+
+  El Nido sits at the northern end of the main island and looks out on Bacuit Bay. Boats leave each morning for
+  lagoons, sandbars and beaches under the cliffs. Coron is a town on Busuanga Island, further north, known for freshwater
+  lakes between limestone peaks and for Second World War wrecks that draw divers.
+
+
+  Puerto Princesa, the provincial capital, is the gateway to the Underground River. Port Barton, between Puerto
+  Princesa and El Nido, is smaller and quieter than either.
+
+
+  ## How to link them
+
+
+  A fast ferry joins Coron and El Nido in about three and a half hours. Boats run almost daily from October to May
+  and about twice a week from June to September. Bad weather cancels them, so keep a spare day before any international
+  flight.
+
+  '

@@ -1,0 +1,51 @@
+name: Central Luzon
+order: 8
+region: Luzon
+line: A crater lake, and the country's best cooks
+intro: Pampanga, Clark and Subic make an easy break from Manila. Clark airport is also the new starting point for
+  many island flights.
+photo:
+  file: photos/central-luzon.jpg
+  alt: The crater lake of Mount Pinatubo
+facts:
+  Get there: Two to three hours by road from Manila, or fly to Clark
+  Best months: December to April
+  Allow: One or two nights
+  Good for: An early flight from Clark
+places:
+- name: Mount Pinatubo
+  text: Blue-green water inside a young volcano.
+  image: Mount Pinatubo crater lake.jpg
+- name: Subic Bay
+  text: Quiet coves and jungle within reach of the capital.
+  image: Subic Bay.jpg
+- name: Sisig
+  text: Chopped pork, calamansi and chilli on a hot plate.
+  image: Sisig.jpg
+guides:
+- filipino-food-guide
+- getting-around-the-philippines
+map:
+  x: 142.8
+  y: 234.4
+  label: left
+body: '## Pinatubo and Pampanga
+
+
+  Mount Pinatubo erupted in 1991 and left a lake in its crater. Trips run by 4x4 across old ash flows, followed
+  by a walk. Access depends on weather and safety rules, so book through a registered local operator and confirm
+  the day before.
+
+
+  Pampanga is known across the country for its cooking. Sizzling sisig comes from here, and Angeles City is the
+  place to order it.
+
+
+  ## Clark and Subic
+
+
+  Since March 2026 many small-plane flights to the islands leave from Clark instead of Manila, including El Nido.
+  A night here before an early flight is often the simplest plan. Subic, on the coast, has beaches and forest inside
+  a former naval base.
+
+  '

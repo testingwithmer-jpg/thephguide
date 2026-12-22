@@ -1,0 +1,48 @@
+name: Bohol
+order: 5
+region: Central Visayas
+line: Over a thousand hills and one tiny primate
+intro: Bohol pairs a green interior with the beaches of Panglao. It is the easiest second stop after Cebu.
+photo:
+  file: photos/bohol.jpg
+  alt: The Chocolate Hills in Bohol
+facts:
+  Get there: Fly to Bohol-Panglao, or ferry from Cebu in two hours
+  Best months: December to May. The hills are brownest late in the dry season
+  Allow: Three nights
+  Base: Panglao for beaches, Loboc for the river
+places:
+- name: Chocolate Hills
+  text: Climb to the viewing deck in Carmen early, before the tour vans.
+  image: Chocolate Hills.jpg
+- name: Loboc River
+  text: Slow green water, palms on both banks and lunch boats at midday.
+  image: Loboc River.jpg
+- name: Alona Beach
+  text: Panglao at its busiest, and the departure point for dive boats.
+  image: Alona Beach.jpg
+guides:
+- bohol-two-day-itinerary
+- best-islands-in-the-philippines
+map:
+  x: 285.6
+  y: 450
+  label: right
+body: '## Inland, then the beach
+
+
+  The Chocolate Hills rise from the middle of the island, more than 1,200 grassy limestone mounds that turn brown
+  in the dry months. Most people see them on a day loop with the Loboc River and a tarsier sanctuary.
+
+
+  Panglao, joined to Bohol by bridge, has the beaches, dive shops and most of the hotels. Alona is the busy strip.
+  The rest of the island is calmer.
+
+
+  ## See tarsiers the right way
+
+
+  Tarsiers are nocturnal and easily stressed. Choose the sanctuary in Corella, where they live in forest and visitors
+  keep quiet, and never pay to touch one.
+
+  '

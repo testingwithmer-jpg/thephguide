@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% import 'parts.html' as parts with context %}
+{% block main %}
+<div class="wrap page-head"><h1>Destinations</h1><p class="standfirst">Eight places that cover most first and second trips, from lagoon towns to rice terraces.</p></div>
+<div class="wrap talls">{% for d in dests %}{{ parts.tall(d) }}{% endfor %}</div>
+{{ parts.sell() }}
+{% endblock %}

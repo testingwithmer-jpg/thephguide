@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+{% import 'parts.html' as parts with context %}
+{% block main %}
+<article class="story"{% if a.partner %} data-seen="article/{{ a.slug }}"{% endif %}>
+  <header class="story-head">
+    <div>
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><a href="{{ section_url(a.section) }}">{{ sections[a.section].title }}</a></nav>
+      <h1>{{ a.title }}</h1>
+      <p class="standfirst">{{ a.description }}</p>
+      <p class="dates">By {{ a.author or site.byline }}. {% if a.updated != a.date %}Updated {{ a.updated | nice_date }}{% else %}Published {{ a.date | nice_date }}{% endif %}</p>
+    </div>
+    <figure>{{ img(a.image, a.image_alt, '(max-width: 900px) 100vw, 55vw', eager=True) }}{% if a.credit %}<figcaption>Photo: <a href="{{ a.credit.page }}" target="_blank" rel="noopener">{{ a.credit.author }}</a>, {{ a.credit.licence }}</figcaption>{% endif %}</figure>
+  </header>
+  <div class="wrap story-cols">
+    <div class="prose">
+      {% if a.archived %}<p class="archived">This guide is in our archive. Prices, hours and rules may have changed since {{ a.updated | nice_date }}.</p>{% endif %}
+      {% if a.answer %}<div class="answer"><h2>The short answer</h2><p>{{ a.answer }}</p></div>{% endif %}
+      {% if a.partner %}{{ a.html | replace('rel="noopener"', 'rel="sponsored noopener" data-click="article/' ~ a.slug ~ '/link"') | safe }}{% else %}{{ a.html }}{% endif %}
+    </div>
+    <aside class="side">
+      {% if a.facts %}<section><h2>{{ a.facts_title or 'At a glance' }}</h2>{{ parts.facts(a.facts) }}{% if a.cta %}<a class="button" href="{{ a.cta.url }}" target="_blank" rel="sponsored noopener" data-click="article/{{ a.slug }}/website">{{ a.cta.label }}</a>{% endif %}</section>
+      {% elif a.toc | length > 2 %}<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>{% if a.ranked %}<li><a href="#ranked">{{ a.ranked_title }}</a></li>{% endif %}{% for t in a.toc %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}{% if a.faq %}<li><a href="#questions">Common questions</a></li>{% endif %}</ul></nav>{% endif %}
+      {% for ad in ads_for('articles') %}{{ parts.banner(ad) }}{% endfor %}
+    </aside>
+  </div>
+  {% if a.ranked %}
+  <section class="ranked" id="ranked"><div class="wrap"><h2>{{ a.ranked_title }}</h2><ol>{% for r in a.ranked %}<li id="{{ slugify(r.name) }}"><a href="{{ pic(r.image).large }}" data-zoom>{{ img(r.image, r.name, '(max-width: 700px) 100vw, 45vw') }}</a><div><h3>{{ r.name }}</h3><p class="where">{{ r.where }}</p><p>{{ r.text }}</p></div></li>{% endfor %}</ol></div></section>
+  {% endif %}
+  {% if a.faq or a.sources %}
+  <div class="wrap after">
+    {% if a.faq %}<section><h2 id="questions">Common questions</h2>{% for q in a.faq %}<div class="qa"><h3>{{ q.q }}</h3><p>{{ q.a }}</p></div>{% endfor %}</section>{% endif %}
+    {% if a.sources %}<section class="sources"><h2>Where we checked</h2><ul>{% for s in a.sources %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a></li>{% endfor %}</ul><p>Prices and hours change. Spotted a mistake? <a href="mailto:{{ site.email }}?subject=Correction">Tell us</a> and we will fix it.</p></section>{% endif %}
+  </div>
+  {% endif %}
+</article>
+<section class="wrap block"><h2>Read next</h2><div class="grid">{% for r in related %}{{ parts.card(r) }}{% endfor %}</div></section>
+{% endblock %}

@@ -1,0 +1,49 @@
+name: Manila
+order: 6
+region: Luzon
+line: Four centuries inside one set of walls
+intro: Most trips pass through Manila. Give it a full day and a sensible base and it repays you with history, museums
+  and very good food.
+photo:
+  file: photos/san-agustin.jpg
+  alt: The cloister of San Agustin Museum in Intramuros, Manila
+facts:
+  Get there: Fly to Ninoy Aquino International Airport (NAIA)
+  Best months: December to February
+  Allow: One or two nights
+  To Makati: About ₱300 to ₱500 by Grab
+places:
+- name: Fort Santiago
+  text: The citadel at the river end of Intramuros, and a memorial to Jose Rizal.
+  image: Fort Santiago.jpg
+- name: Binondo
+  text: Dumplings, noodles and hardware shops behind a painted arch.
+  image: Binondo Chinatown.jpg
+- name: National Museum
+  text: A grand complex beside Rizal Park with fine arts, anthropology and natural history.
+  image: National Museum of the Philippines.jpg
+guides:
+- intramuros-walking-guide
+- where-to-stay-in-manila
+map:
+  x: 167.5
+  y: 256
+  label: left
+body: '## One area at a time
+
+
+  Traffic decides everything here, so plan each day around one or two neighbouring districts. Start in Intramuros,
+  the walled Spanish city. Rizal Park and the National Museum are next door. Binondo, across the river, is one of
+  the oldest Chinatowns in the world and the place to eat on foot.
+
+
+  Makati and Bonifacio Global City are the modern districts, with most of the good hotels, restaurants and bars.
+
+
+  ## How long to stay
+
+
+  One full day covers Intramuros and Binondo. Two lets you add museums and a proper dinner. If you have a late flight
+  out, keep that day for Manila and avoid a same-day island connection.
+
+  '

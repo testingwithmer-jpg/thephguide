@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block main %}
+<div class="wrap prose page">
+<h1>Photo credits</h1>
+<p>These photographs come from Wikimedia Commons and are used under the licence shown. We cropped and resized them.</p>
+<div class="table-wrap"><table><thead><tr><th>Photo</th><th>Photographer</th><th>Licence</th></tr></thead><tbody>{% for f, c in credits.items() %}<tr><td><a href="{{ c.page }}" target="_blank" rel="noopener">{{ c.subject }}</a></td><td>{{ c.author }}</td><td>{% if c.licence_url %}<a href="{{ c.licence_url }}" target="_blank" rel="noopener">{{ c.licence }}</a>{% else %}{{ c.licence }}{% endif %}</td></tr>{% endfor %}</tbody></table></div>
+<p>Is one of the photographs on this site yours, or credited wrongly? Email <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</div>
+{% endblock %}

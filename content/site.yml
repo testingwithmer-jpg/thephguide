@@ -1,0 +1,32 @@
+# Site settings. Change a value here and the whole site updates.
+name: The PH Guide
+domain: https://www.thephguide.com
+email: admin@thephguide.com
+byline: The PH Guide team
+description: The PH Guide is a travel guide to the Philippines, with island guides, ferry and flight routes, entry rules, local fees, food and where to stay.
+
+# Visitor and click counting. This is your code at goatcounter.com.
+goatcounter: thephguide
+# Google AdSense publisher ID (starts with ca-pub-). Leave empty until approved.
+adsense: ""
+indexnow_key: 4e9a7c25d1b84f60a3c8e5170f6d2b94
+
+sections:
+  islands: {title: Islands, heading: Islands and beaches, intro: "Which island to choose, how to reach it, and what it costs once you are there."}
+  experiences: {title: Things to do, heading: Things to do in the Philippines, intro: "Lagoons, rice terraces, reefs, old streets and one very large festival."}
+  food-drink: {title: Food, heading: Food and drink, intro: "Sour soups, charcoal pork, shaved ice, and how to order them."}
+  stays: {title: Stays, heading: Where to stay, intro: "Pick the area before the hotel. It decides how the rest of the trip feels."}
+  travel-tips: {title: Plan your trip, heading: Plan your Philippines trip, intro: "Entry rules, airports, ferries, seasons and routes. Read these before you book."}
+
+# Facts band on the homepage. Check these when rules or prices change.
+glance:
+  checked: 22 December 2026
+  items:
+  - {label: Visa-free stay, value: 30 days, note: "for most nationalities", link: /stories/philippines-entry-requirements-etravel/}
+  - {label: eTravel form, value: Free, note: "file it within 72 hours of landing", link: /stories/philippines-entry-requirements-etravel/}
+  - {label: Getting onto Boracay, value: ₱500, note: "three port fees, foreign visitors", link: /stories/how-to-get-to-boracay-fees/}
+  - {label: El Nido eco fee, value: ₱400, note: "lasts ten days", link: /stories/el-nido-island-hopping-tours/}
+  - {label: Sinulog parade, value: 17 Jan, note: "Cebu City, 2027", link: /stories/sinulog-2027-guide/}
+
+home_lead: el-nido-island-hopping-tours
+home_side: [sinulog-2027-guide, getting-around-the-philippines, banaue-batad-rice-terraces]

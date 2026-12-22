@@ -1,15 +1,14 @@
 # The PH Guide
 
-Responsive editorial travel guide to the Philippines. Built with plain HTML, CSS and JavaScript.
+The website is built from the files in `content/`. Edit those, not the `.html` pages. Changes go live a few minutes after you save.
 
-## Site structure
-- `index.html` — homepage
-- `destinations/`, `food-drink/`, `stays/`, `experiences/`, `travel-tips/`, `about/` — clean-URL section pages
-- `assets/` — local image library and brand assets
-- `styles.css`, `script.js` — shared design and interactions
-
-## GitHub Pages
-The repository includes a CNAME for `thephguide.com`. Confirm GitHub Pages is enabled for `main` / root in Settings → Pages, verify the domain DNS records with your registrar, then enable Enforce HTTPS when available.
-
-## Editorial standards
-Confirm practical details against current official sources. Clearly identify paid placements. Confirm that each image is owned or licensed for publication and complete `assets/IMAGE-CREDITS.md` before launch.
+- **Articles:** `content/articles/`. Delete a file to remove the article. Set a future `date` to schedule one.
+- **Destinations:** `content/destinations/`
+- **Archive:** an article moves to the archive six months after its last update. Add `keep: true` to stop that.
+- **Edit with forms, no code:** sign in with GitHub at https://app.pagescms.org and open this repository.
+- **Top 10 business lists:** add a file to `content/listings/`, in the same format as The BKK Guide lists. The list page, menu link, homepage row, search and reports are created automatically.
+- **Banner adverts:** `content/ads.yml`. They start and stop on the dates you set.
+- **Site settings, homepage facts and lead stories:** `content/site.yml`
+- **Visitor and client reports:** https://www.thephguide.com/reports/ (create a free goatcounter.com account with the code `thephguide` first)
+- **Leave your own visits out:** open https://www.thephguide.com/?count=off once on each device.
+- **Writing a new article:** `WEEKLY.md`

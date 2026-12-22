@@ -1,0 +1,50 @@
+name: Cebu
+order: 4
+region: Central Visayas
+line: A city, a canyon and a million sardines
+intro: Cebu is the crossroads of the Visayas. Land here and you are a ferry or a bus from reefs, waterfalls and
+  half a dozen other islands.
+photo:
+  file: photos/cebu.jpg
+  alt: Dancers in purple costume at the Sinulog festival in Cebu
+facts:
+  Get there: Fly to Mactan-Cebu International Airport
+  Best months: December to May
+  Allow: Two nights in the south, one in the city
+  Next stop: Bohol, two hours by fast ferry
+places:
+- name: Kawasan Falls
+  text: Bright blue pools in Badian, and the finish line of the canyoneering route.
+  image: Kawasan Falls 1.jpg
+- name: Magellan's Cross
+  text: A small chapel in the old centre, next to the Basilica.
+  image: Magellan's Cross.jpg
+- name: Bantayan Island
+  text: Shallow water, white sand and a slower pace in the far north.
+  image: Bantayan Island.webp
+guides:
+- moalboal-kawasan-falls-guide
+- sinulog-2027-guide
+map:
+  x: 281.7
+  y: 427.2
+  label: left
+body: '## North, south or city
+
+
+  Cebu is long and thin, so choose a direction. South takes you to Moalboal and Kawasan Falls. North takes you to
+  Bantayan and Malapascua, two small islands with pale sand and good diving. Trying to do both in one short trip
+  means days in a van.
+
+
+  Cebu City is worth a day for Magellan''s Cross, the Basilica del Santo Nino and roast pork. In January the city
+  fills for Sinulog.
+
+
+  ## A useful hub
+
+
+  Mactan airport has direct flights to most of the islands, including Siargao and El Nido. Fast ferries to Bohol
+  take about two hours from the city piers.
+
+  '
