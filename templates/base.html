@@ -50,6 +50,12 @@
 <main id="main">
 {% block main %}{% endblock %}
 </main>
+{% if url != '/' %}
+<nav class="quick" aria-label="Back and home">
+  <a class="back" href="{{ '/destinations/' if nav == 'destinations' and url != '/destinations/' else section_url(nav) if nav in sections and url != section_url(nav) else '/lists/' if nav == 'lists' and url != '/lists/' else '/' }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg>Back</a>
+  <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.5 12 4l8.5 7.5M6 10v10h12V10"/></svg>Home</a>
+</nav>
+{% endif %}
 <footer class="foot">
   <div class="wrap foot-grid">
     <div><p class="foot-line">Good trips start with the right island.</p><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>

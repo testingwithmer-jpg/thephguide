@@ -20,6 +20,14 @@
   button.addEventListener("click", () => setMenu(!top.classList.contains("open")));
   addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
 
+  // Back returns to the previous page on this site, or to the section if the visitor arrived from elsewhere.
+  const back = $(".back");
+  if (back) back.addEventListener("click", e => {
+    let same = false;
+    try { same = new URL(document.referrer).origin === location.origin; } catch {}
+    if (same && history.length > 1 && !e.metaKey && !e.ctrlKey) { e.preventDefault(); history.back(); }
+  });
+
   // Homepage: each island name brings up its photograph
   const hero = $("[data-hero]");
   if (hero) {
