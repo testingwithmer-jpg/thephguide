@@ -310,8 +310,11 @@ def main():
     newest = max(a["updated"] for a in articles)
     active = [a for a in articles if not a["archived"]]
     archived = [a for a in articles if a["archived"]]
-    lead = by_slug.get(SITE.get("home_lead")) or (active or articles)[0]
-    side = [by_slug[x] for x in SITE.get("home_side") or [] if x in by_slug]
+    # Only current articles lead the homepage. If a chosen one is archived, the newest current one takes its place.
+    pool = [a for a in active if not a["partner"]] or articles
+    lead = next((a for a in pool if a["slug"] == SITE.get("home_lead")), pool[0])
+    side = [a for x in SITE.get("home_side") or [] for a in pool if a["slug"] == x and a is not lead]
+    side += [a for a in pool if a is not lead and a not in side][:max(0, 3 - len(side))]
     rest = [a for a in active + archived if a is not lead and a not in side and not a["partner"]]
     write("/", "home.html", newest, title=f"{SITE['name']}: islands, food and travel in the Philippines", description=SITE["description"], over=True,
           lead=lead, side=side, rest=rest, og_image=dests[0]["photo"]["file"], ld=ld(ORG, {
@@ -327,8 +330,8 @@ def main():
     for key, sec in live.items():
         mine = [a for a in active if a["section"] == key] or [a for a in archived if a["section"] == key]
         write(section_url(key), "section.html", max(a["updated"] for a in mine), title=sec["heading"], description=sec["intro"], key=key, sec=sec,
-              items=mine, nav=key, og_image=mine[0]["image"], ld=ld(ORG, crumbs((sec["title"], section_url(key)))))
-    write("/stories/", "section.html", newest, title="All guides", description="Every guide on The PH Guide, newest first.", key="all", items=active,
+              items=mine, old=any(a["section"] == key for a in archived), nav=key, og_image=mine[0]["image"], ld=ld(ORG, crumbs((sec["title"], section_url(key)))))
+    write("/stories/", "section.html", newest, title="All guides", description="Every guide on The PH Guide, newest first.", key="all", items=active or articles, old=bool(archived),
           sec={"heading": "All guides", "intro": "Every guide on the site, newest first."}, og_image=lead["image"], ld=ld(ORG, crumbs(("All guides", "/stories/"))))
     write("/destinations/", "destinations.html", newest, title="Philippines destinations", nav="destinations", og_image=dests[1]["photo"]["file"],
           description="Guides to Palawan, Boracay, Siargao, Cebu, Bohol, Manila and Luzon: how to get there, when to go and how long to stay.",
@@ -345,7 +348,7 @@ def main():
               og_image=L["items"][0]["photos"][0]["file"], ld=list_ld(L))
     if lists:
         write("/lists/", "lists.html", newest, title="Top 10 lists across the Philippines", description="Ranked lists of businesses in the Philippines, city by city.", nav="lists")
-    write("/archive/", "archive.html", index=bool(archived), title="Archived guides", description="Older guides from The PH Guide, kept for reference.", old=archived)
+    write("/archive/", "archive.html", index=bool(archived), title="Archived articles", description="Older guides from The PH Guide, kept for reference.", old=archived)
     for name, title, desc in [
         ("about", "About The PH Guide", "Who we are, what we cover and how to get in touch."),
         ("editorial-policy", "How we make our guides", "How The PH Guide checks facts, corrects mistakes and works with businesses."),

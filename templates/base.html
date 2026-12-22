@@ -55,7 +55,7 @@
     <div><p class="foot-line">Good trips start with the right island.</p><a href="mailto:{{ site.email }}">{{ site.email }}</a></div>
     <nav aria-label="Destinations">{% for d in dests %}<a href="{{ d.url }}">{{ d.name }}</a>{% endfor %}</nav>
     <nav aria-label="Guides">{% for key, s in live.items() %}<a href="{{ section_url(key) }}">{{ s.title }}</a>{% endfor %}<a href="/stories/">All guides</a><a href="/search/">Search</a></nav>
-    <nav aria-label="About"><a href="/partnerships/">Advertise</a><a href="/about/">About and contact</a><a href="/editorial-policy/">Editorial policy</a><a href="/photo-credits/">Photo credits</a><a href="/privacy/">Privacy</a></nav>
+    <nav aria-label="About"><a href="/partnerships/">Advertise</a><a href="/about/">About and contact</a><a href="/editorial-policy/">Editorial policy</a><a href="/photo-credits/">Photo credits</a><a href="/archive/">Archived articles</a><a href="/privacy/">Privacy</a></nav>
   </div>
   <p class="wordmark" aria-hidden="true">The PH Guide</p>
   <p class="wrap foot-end">&copy; {{ year }} {{ site.name }}</p>

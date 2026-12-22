@@ -3,6 +3,7 @@
 {% block main %}
 <div class="wrap page-head"><h1>{{ sec.heading }}</h1><p class="standfirst">{{ sec.intro }}</p></div>
 <div class="wrap mosaic">{% for a in items %}{{ parts.card(a, '(max-width: 700px) 100vw, 50vw') }}{% endfor %}</div>
+{% if old %}<p class="wrap block"><a href="/archive/">See older guides in the archive</a></p>{% endif %}
 {% for ad in ads_for(key) %}<div class="wrap">{{ parts.banner(ad) }}</div>{% endfor %}
 {% for L in lists.values() if L.section == key %}<div class="wrap block">{{ parts.listrow(L) }}</div>{% endfor %}
 {% if key == 'islands' %}<section class="wrap block"><h2>Pick a destination</h2><div class="talls four">{% for d in dests[:4] %}{{ parts.tall(d, False) }}{% endfor %}</div></section>{% endif %}
