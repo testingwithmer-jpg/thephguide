@@ -268,3 +268,44 @@ td{border-bottom:1px solid var(--line);padding:.8rem 1rem .8rem 0;vertical-align
 .banner a{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){*,::before,::after{transition-duration:.01ms!important;animation:none!important;scroll-behavior:auto!important}@view-transition{navigation:none}}
+
+/* phones: swipe sideways and compact rows, so pages stay short */
+@media(max-width:44rem){
+:root{--space:3.25rem}
+.block>h2,.block-head h2,.plates h2,.atlas h2,.sell h2,.ranked h2{font-size:2rem;margin-bottom:1.2rem}
+.glance{padding:1.6rem 0}.glance h2{margin-bottom:1rem}
+.glance ul,.spots,.talls.four{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-inline:calc(50% - 50vw);padding-inline:clamp(1.15rem,4vw,4rem);scroll-padding-inline:clamp(1.15rem,4vw,4rem)}
+.glance ul::-webkit-scrollbar,.spots::-webkit-scrollbar,.talls.four::-webkit-scrollbar{display:none}
+.glance li{flex:0 0 42vw;scroll-snap-align:start}
+.glance a{display:block}.glance b{margin-bottom:.5rem}
+.spots figure{flex:0 0 68vw;scroll-snap-align:start}
+.talls.four .tall{flex:0 0 42vw;scroll-snap-align:start}
+.lead{gap:1.5rem}.lead-main h2{font-size:2rem;margin:1.1rem 0 .6rem}.lead-main p{font-size:1.0625rem}
+.lead-side{gap:1rem}.lead-side a{grid-template-columns:6rem 1fr}.lead-side h3{font-size:1.2rem}
+.atlas .wrap{gap:1.5rem}.atlas-side h2{display:none}
+.atlas-map .map{height:25rem}
+.atlas-cards>a{display:grid;grid-template-columns:7.5rem 1fr;column-gap:1rem;align-content:start}
+.atlas .shot{aspect-ratio:1;grid-row:span 2}.atlas h3{font-size:1.7rem;margin:0 0 .3rem;align-self:end}
+.atlas-cards p{margin:0;font-size:1rem;line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.atlas dl{display:none}
+.plates-head{margin-bottom:1rem}.plates-head p{font-size:1.0625rem}
+.plate-rail{gap:1rem}.plate-rail li{flex-basis:8.75rem}.plate-rail b{font-size:1.3rem}
+.grid,.grid.two,.mosaic{gap:1.1rem}
+.grid .card:not(:first-child) a,.mosaic .card:not(:first-child) a{display:grid;grid-template-columns:6.5rem 1fr;gap:1rem;align-items:center}
+.grid .card:not(:first-child) .shot,.mosaic .card:nth-child(n+2) .shot{aspect-ratio:1!important}
+.grid .card:not(:first-child) h3,.mosaic .card:not(:first-child) h3{font-size:1.2rem;margin:0}
+.grid .card:not(:first-child) p,.mosaic .card:not(:first-child) p{display:none}
+.home .mosaic .card:nth-child(n+5){display:none}
+.ranked ol{gap:2.5rem}.ranked li{gap:1rem}.ranked img{aspect-ratio:3/2}.ranked h3{font-size:2rem}.ranked p{font-size:1.0625rem}.where{margin:.3rem 0 .5rem}
+.sell{padding:2.5rem 0}.sell .wrap{gap:1rem}.sell p{font-size:1.0625rem}
+.foot{padding-top:2.5rem}.foot-grid{gap:1.75rem}.foot-grid nav[aria-label=Destinations]{display:none}
+.dest-map{padding:1.25rem}.dest-map .map{max-height:20rem}
+.dest-body,.story-cols{gap:2rem}.prose{font-size:1.0938rem}
+}
+@media(max-width:44rem){
+.atlas-cards p{align-self:start}
+.map text{font-size:19px}.map .on text{font-size:22px}
+.dest-map{display:none}
+.ranked ol{gap:1.75rem}.ranked li{grid-template-columns:7.5rem minmax(0,1fr);align-items:start}.ranked img{aspect-ratio:1}
+.ranked h3{font-size:1.55rem}.ranked .where{font-size:1rem;line-height:1.35}.ranked p{font-size:1rem;line-height:1.5;margin:0}
+}
