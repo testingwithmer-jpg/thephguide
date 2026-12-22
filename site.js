@@ -33,7 +33,24 @@
     };
     // The other photographs load once the page is up, so the first one is not slowed down.
     addEventListener("load", () => $$("img", hero).forEach(p => { p.loading = "eager"; }));
-    names.forEach((n, i) => ["pointerenter", "focus"].forEach(t => n.addEventListener(t, () => { held = true; show(i); })));
+    names.forEach((n, i) => {
+      // Hover is for a mouse only. On a phone it would swallow the first tap.
+      n.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") { held = true; show(i); } });
+      n.addEventListener("focus", () => { if (n.matches(":focus-visible")) { held = true; show(i); } });
+      // One tap: the photograph comes forward, then the page opens on the same photograph.
+      n.addEventListener("click", e => {
+        if (still || e.detail === 0 || e.metaKey || e.ctrlKey || !matchMedia("(hover: none)").matches) return;
+        e.preventDefault();
+        if (hero.classList.contains("going")) return;
+        held = true;
+        show(i);
+        hero.classList.add("going");
+        fetch(n.href).catch(() => {});
+        setTimeout(() => { location.href = n.href; }, 750);
+      });
+    });
+    // Coming back with the Back button starts the homepage fresh.
+    addEventListener("pageshow", () => { hero.classList.remove("going"); held = false; });
     $(".names", hero).addEventListener("pointerleave", () => { held = false; });
     if (!still) setInterval(() => { if (!held && !document.hidden && scrollY < innerHeight) show((now + 1) % names.length); }, 5000);
   }

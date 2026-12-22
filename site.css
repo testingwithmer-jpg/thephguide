@@ -53,7 +53,15 @@ a:hover .shot img,.tall:hover img{transform:scale(1.045)}
 .hero h1{font-size:clamp(1.45rem,2.5vw,2.2rem);margin-bottom:clamp(.75rem,1.5vw,1.25rem)}
 .names{list-style:none;display:grid;grid-template-columns:repeat(3,max-content);gap:.16em .62em;font:400 clamp(3rem,7.1vw,7.6rem)/1.05 var(--head);letter-spacing:-.015em;margin-left:-.04em}
 .names a{text-decoration:none;color:rgb(255 255 255/.8);transition:color .35s}
-.names a.on,.names a:hover{color:var(--mango)}
+.names a.on{color:var(--mango)}
+@media(hover:hover){.names a:hover{color:var(--mango)}}
+.names a{-webkit-tap-highlight-color:transparent}
+.names a,.hero h1,.hero-line{transition:color .35s,opacity .35s,transform .75s cubic-bezier(.2,.7,.2,1)}
+.hero.going .hero-pics>div{transition-duration:.35s}
+.hero.going .on img{transform:scale(1.16);transition:transform .95s cubic-bezier(.3,0,.2,1)}
+.hero.going .names a:not(.on),.hero.going h1,.hero.going .hero-line{opacity:0}
+.hero.going .names a.on{transform:scale(1.08);transform-origin:left}
+.hero.going .hero-pics>.on,.dest-hero>img{view-transition-name:cover}
 .hero-line{margin:clamp(1rem,2vw,1.6rem) 0 0;font-size:clamp(1.1rem,1.5vw,1.35rem);font-weight:500}
 
 /* facts */
